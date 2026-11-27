@@ -2,13 +2,14 @@
 
 Data Science student at Colorado State University pursuing a B.S. in Data Science with a concentration in Mathematics.
 
-## Interests
+## Areas of Interest
 
-- Data Science
-- Analytics
 - Machine Learning
+- Predictive Analytics
+- Data Visualization
 - Business Intelligence
-- Problem Solving
+- Statistical Modeling
+- Sports Analytics
 
 ## Technical Skills
 
@@ -41,13 +42,6 @@ Skills demonstrated:
 - Exploratory Data Analysis
 - Statistical Analysis
 - Data Visualization
-
-## Certifications
-
-- American Red Cross Water Safety Instructor (WSI)
-- American Red Cross Lifeguarding Certification
-- American Red Cross CPR/AED Certification
-- American Red Cross First Aid Certification
 
 ## Connect
 
